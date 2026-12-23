@@ -9,10 +9,10 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://sugar-bloom.navnisha.tech"><img src="assets/sugar-bloom.webp" alt="Sugar &amp; Bloom website" width="100%"></a>
-<h3>Sugar &amp; Bloom</h3>
-<p>A 3D bakery with the roof lifted off. Flip the lights and ovens, then walk in and fill a box.</p>
-<p><a href="https://sugar-bloom.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/sugar-bloom">Code</a></p>
+<a href="https://estaro-real-estate.navnisha.tech"><img src="assets/estaro.webp" alt="Estaro website" width="100%"></a>
+<h3>Estaro</h3>
+<p>A real estate site with an AI chat assistant and viewing bookings.</p>
+<p><a href="https://estaro-real-estate.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/estaro-real-estate">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://student-verse.navnisha.tech"><img src="assets/studentverse.webp" alt="StudentVerse website" width="100%"></a>
@@ -29,10 +29,10 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 <p><a href="https://selene-outerspace.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/selene-outerspace">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://estaro-real-estate.navnisha.tech"><img src="assets/estaro.webp" alt="Estaro website" width="100%"></a>
-<h3>Estaro</h3>
-<p>A real estate site with an AI chat assistant and viewing bookings.</p>
-<p><a href="https://estaro-real-estate.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/estaro-real-estate">Code</a></p>
+<a href="https://sugar-bloom.navnisha.tech"><img src="assets/sugar-bloom.webp" alt="Sugar &amp; Bloom website" width="100%"></a>
+<h3>Sugar &amp; Bloom</h3>
+<p>A 3D bakery with the roof lifted off. Flip the lights and ovens, then walk in and fill a box.</p>
+<p><a href="https://sugar-bloom.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/sugar-bloom">Code</a></p>
 </td>
 </tr>
 <tr>
