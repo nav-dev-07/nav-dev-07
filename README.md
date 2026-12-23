@@ -29,29 +29,29 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 <p><a href="https://selene-outerspace.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/selene-outerspace">Code</a></p>
 </td>
 <td width="50%" valign="top">
-<a href="https://chocomonarch.navnisha.tech"><img src="assets/choco-monarch.webp" alt="Choco Monarch website" width="100%"></a>
-<h3>Choco Monarch</h3>
-<p>A Belgian chocolate café in Dubai and Sharjah, with a name you can stir.</p>
-<p><a href="https://chocomonarch.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/chocomonarch">Code</a></p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
 <a href="https://estaro-real-estate.navnisha.tech"><img src="assets/estaro.webp" alt="Estaro website" width="100%"></a>
 <h3>Estaro</h3>
 <p>A real estate site with an AI chat assistant and viewing bookings.</p>
 <p><a href="https://estaro-real-estate.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/estaro-real-estate">Code</a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
-<a href="https://decode-mystery.navnisha.tech"><img src="assets/decode.webp" alt="Decode website" width="100%"></a>
-<h3>Decode</h3>
-<p>A five-minute browser mystery: one signal, three layers of encryption.</p>
-<p><a href="https://decode-mystery.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/decode-mystery">Code</a></p>
+<a href="https://chocomonarch.navnisha.tech"><img src="assets/choco-monarch.webp" alt="Choco Monarch website" width="100%"></a>
+<h3>Choco Monarch</h3>
+<p>A Belgian chocolate café in Dubai and Sharjah, with a name you can stir.</p>
+<p><a href="https://chocomonarch.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/chocomonarch">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<a href="https://record-wall.navnisha.tech"><img src="assets/record-wall.webp" alt="Record Wall website" width="100%"></a>
+<h3>Record Wall</h3>
+<p>A record collection in a quiet white room. Pull one off the shelf by its spine and press play.</p>
+<p><a href="https://record-wall.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/record-wall">Code</a></p>
 </td>
 </tr>
 </table>
 
-**More to explore:** [Nacré Perfume](https://perfume-nacre.navnisha.tech), a fragrance story told underwater · [Record Wall](https://record-wall.navnisha.tech), a record collection you can pull off the shelf ([code](https://github.com/nav-dev-07/record-wall)) · [Slow Coffee](https://slow-coffee.navnisha.tech), one bean's journey to a latte · [Olive Lab](https://olive-lab.navnisha.tech), enterprise AI and robotics · [Elevanta AI](https://elevanta-ai.navnisha.tech), business automation
+**More to explore:** [Nacré Perfume](https://perfume-nacre.navnisha.tech), a fragrance story told underwater · [Decode](https://decode-mystery.navnisha.tech), a five-minute browser mystery ([code](https://github.com/nav-dev-07/decode-mystery)) · [Slow Coffee](https://slow-coffee.navnisha.tech), one bean's journey to a latte · [Olive Lab](https://olive-lab.navnisha.tech), enterprise AI and robotics · [Elevanta AI](https://elevanta-ai.navnisha.tech), business automation
 
 ## What I work with
 
