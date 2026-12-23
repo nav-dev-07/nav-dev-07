@@ -2,7 +2,7 @@
 
 Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I design and build websites you can play with: scratch them, stir them, walk around inside them.
 
-**[Fly through my 3D portfolio](https://designportfolio.navnisha.tech)** · [LinkedIn](https://www.linkedin.com/in/navnisha-konath-a8b6a236b/) · [Instagram](https://www.instagram.com/its.not.nav_19)
+**[Fly through my 3D portfolio](https://designportfolio.navnisha.tech)** · [LinkedIn](https://www.linkedin.com/in/navnisha-konath/) · [Instagram](https://www.instagram.com/its.not.nav_19)
 
 ## Things I've made
 
