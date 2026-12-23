@@ -12,7 +12,7 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 <a href="https://sugar-bloom.navnisha.tech"><img src="assets/sugar-bloom.webp" alt="Sugar &amp; Bloom website" width="100%"></a>
 <h3>Sugar &amp; Bloom</h3>
 <p>A 3D bakery with the roof lifted off. Flip the lights and ovens, then walk in and fill a box.</p>
-<p><a href="https://sugar-bloom.navnisha.tech">Visit site</a></p>
+<p><a href="https://sugar-bloom.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/sugar-bloom">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <a href="https://student-verse.navnisha.tech"><img src="assets/studentverse.webp" alt="StudentVerse website" width="100%"></a>
@@ -32,7 +32,7 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 <a href="https://chocomonarch.navnisha.tech"><img src="assets/choco-monarch.webp" alt="Choco Monarch website" width="100%"></a>
 <h3>Choco Monarch</h3>
 <p>A Belgian chocolate café in Dubai and Sharjah, with a name you can stir.</p>
-<p><a href="https://chocomonarch.navnisha.tech">Visit site</a></p>
+<p><a href="https://chocomonarch.navnisha.tech">Visit site</a> · <a href="https://github.com/nav-dev-07/chocomonarch">Code</a></p>
 </td>
 </tr>
 <tr>
