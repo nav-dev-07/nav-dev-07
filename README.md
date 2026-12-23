@@ -51,7 +51,7 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 </tr>
 </table>
 
-**More to explore:** [Nacré Perfume](https://perfume-nacre.navnisha.tech), a fragrance story told underwater · [Record Wall](https://record-wall.navnisha.tech), a record collection you can pull off the shelf · [Slow Coffee](https://slow-coffee.navnisha.tech), one bean's journey to a latte · [Olive Lab](https://olive-lab.navnisha.tech), enterprise AI and robotics · [Elevanta AI](https://elevanta-ai.navnisha.tech), business automation
+**More to explore:** [Nacré Perfume](https://perfume-nacre.navnisha.tech), a fragrance story told underwater · [Record Wall](https://record-wall.navnisha.tech), a record collection you can pull off the shelf ([code](https://github.com/nav-dev-07/record-wall)) · [Slow Coffee](https://slow-coffee.navnisha.tech), one bean's journey to a latte · [Olive Lab](https://olive-lab.navnisha.tech), enterprise AI and robotics · [Elevanta AI](https://elevanta-ai.navnisha.tech), business automation
 
 ## What I work with
 
