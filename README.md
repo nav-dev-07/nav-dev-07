@@ -51,7 +51,7 @@ Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I 
 </tr>
 </table>
 
-**More to explore:** [Nacré Perfume](https://perfume-nacre.navnisha.tech), a fragrance story told underwater · [Decode](https://decode-mystery.navnisha.tech), a five-minute browser mystery ([code](https://github.com/nav-dev-07/decode-mystery)) · [Slow Coffee](https://slow-coffee.navnisha.tech), one bean's journey to a latte · [Olive Lab](https://olive-lab.navnisha.tech), enterprise AI and robotics · [Elevanta AI](https://elevanta-ai.navnisha.tech), business automation
+**More to explore:** [Nacré Perfume](https://perfume-nacre.navnisha.tech), a fragrance story told underwater · [Decode](https://decode-mystery.navnisha.tech), a five-minute browser mystery ([code](https://github.com/nav-dev-07/decode-mystery)) · [Slow Coffee](https://slow-coffee.navnisha.tech), one bean's journey to a latte · [Olive Lab](https://olive-lab.navnisha.tech), enterprise AI and robotics · [Scanvas](https://scanvas.navnisha.tech), QR codes turned into art that still scans ([code](https://github.com/nav-dev-07/scanvas)) · [Elevanta AI](https://elevanta-ai.navnisha.tech), business automation
 
 ## What I work with
 
