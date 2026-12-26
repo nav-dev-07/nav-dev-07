@@ -1,4 +1,4 @@
-<a href="https://designportfolio.navnisha.tech"><img src="assets/hero.svg" alt="Navnisha: a paper city popping up from an open book at sunset, with a paper plane flying past" width="100%"></a>
+<a href="https://designportfolio.navnisha.tech"><img src="assets/hero-paper-city.png" alt="Navnisha: a paper city popping up from an open book at sunset, with a paper plane flying past" width="100%"></a>
 
 Hi! I'm Navnisha, a Computer Science student specializing in AI and Big Data. I design and build websites you can play with: scratch them, stir them, walk around inside them.
 
